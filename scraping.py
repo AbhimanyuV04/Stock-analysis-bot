@@ -21,7 +21,7 @@ driver = webdriver.Chrome(service=s, options=Options())
 url = 'https://in.investing.com/commodities/iron-ore-62-cfr-futures-historical-data'
 driver.get(url)
 
-WebDriverWait(driver, 30).until(
+WebDriverWait(driver, 40).until(
     EC.presence_of_element_located((By.CSS_SELECTOR, "table.freeze-column-w-1.w-full.overflow-x-auto.text-xs.leading-4"))
 )
 
