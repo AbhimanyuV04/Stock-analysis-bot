@@ -68,24 +68,6 @@ The core modelling script. It:
 ### `trial.py` — Quick Stock Download
 A standalone utility that downloads OHLCV stock data from Yahoo Finance (`513361.BO`) and saves it to `stock.csv`.
 
----
-
-## Factors Considered
-
-The `factors` file documents the key variables identified as influencing steel midcap stock prices:
-
-| # | Factor | Status |
-|---|--------|--------|
-| 1 | Raw material prices (iron ore, coking coal) | ✅ Implemented |
-| 2 | Government policies | NLP (planned) |
-| 3 | Import/Export data (global & local) | Planned |
-| 4 | Inflation rates | Planned |
-| 5 | Exchange rates | Planned |
-| 6 | Bank interest rates on loans | Planned |
-| 7 | Political events | NLP (planned) |
-| 8 | Investor & consumer sentiment | NLP (planned) |
-| 9 | Competition (e.g., JSW Steel) | Planned |
-| 10 | Company internal financials | Planned |
 
 ---
 
